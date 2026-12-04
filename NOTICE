@@ -1,0 +1,88 @@
+NOTICE
+
+This repository contains the code for the Master's thesis "Adversarial Robustness of Post-hoc
+Concept Bottleneck Models in Machine Learning". It is built on, and contains code adapted from,
+the open-source projects listed below. The licences and copyright notices of these projects
+apply to the parts that derive from them.
+
+1. Post-hoc Concept Bottleneck Models
+   https://github.com/mertyg/post-hoc-cbm (Mert Yuksekgonul, Maggie Wang, James Zou), MIT licence.
+   The overall structure of post_hoc_cbm/ (data loaders, concept learning, PCBM and PCBM-h
+   training, models) is derived from this repository.
+
+2. Concept Bottleneck Models
+   https://github.com/yewsiang/ConceptBottleneck (Pang Wei Koh et al.), MIT licence.
+   post_hoc_cbm/data/cub.py was obtained from this repository and modified.
+
+3. Label-free Concept Bottleneck Models
+   https://github.com/Trustworthy-ML-Lab/Label-free-CBM (Tuomas Oikarinen et al.).
+   The concept-set scripts in post_hoc_cbm/concepts/GPT/ are adapted from it. Please see the
+   upstream repository for its licence terms.
+
+4. Disparities in Dermatology AI (DDI)
+   post_hoc_cbm/models/derma_models.py is mostly taken from the code released with the DDI paper
+   (see the link in the header of that file).
+
+5. SHAP
+   https://github.com/shap/shap, MIT licence. plots.py contains colour definitions and a bar plot
+   adapted from SHAP.
+
+6. scikit-image
+   BSD 3-Clause licence. plots.py contains colour-conversion routines taken from scikit-image;
+   the licence text is kept in that file.
+
+OpenAI CLIP and AutoAttack are used as dependencies and are not included in this repository.
+
+
+-------------------------------------------------------------------------------
+Licence of 1. Post-hoc Concept Bottleneck Models
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2022 Mert Yuksekgonul
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+-------------------------------------------------------------------------------
+Licence of 2. Concept Bottleneck Models
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2021 Pang Wei Koh, Thao Nguyen, Yew Siang Tang, Stephen Mussman, Emma Pierson, Been Kim, Percy Liang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
